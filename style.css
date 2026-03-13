@@ -1,0 +1,53 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #b2d9e8;
+  margin-top: 40px;
+}
+
+.container {
+  width: 600px;
+  margin: auto;
+  background: rgb(68, 172, 233);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+input, select {
+  padding: 10px;
+  margin: 8px;
+  width: 40%;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  background: #055295;
+  color: white;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #43a047;
+}
+
+.expense {
+  display: flex;
+  justify-content: space-between;
+  background: #fafafa;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  align-items: center;
+}
+
+.deleteBtn {
+  background: red;
+  padding: 6px 10px;
+}
+
+.deleteBtn:hover {
+  background: darkred;
+}

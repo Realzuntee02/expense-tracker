@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Expense Tracker</h1>
+
+<div class="container">
+
+  <input id="descriptionInput" placeholder="Description">
+  <input id="amountInput" type="number" placeholder="Amount">
+  <input id="dateInput" type="date">
+
+  <select id="categoryInput">
+    <option value="">Select Category</option>
+    <option>Food</option>
+    <option>Transport</option>
+    <option>Shopping</option>
+    <option>Other</option>
+  </select>
+
+  <button id="addBtn">Add Expense</button>
+    <select id="filterCategory">
+  <option value="All">All Categories</option>
+  <option value="Food">Food</option>
+  <option value="Transport">Transport</option>
+  <option value="Shopping">Shopping</option>
+  <option value="Other">Other</option>
+</select>
+
+  <h3>Total: ₦<span id="total">0</span></h3>
+
+  <div id="expenseList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
